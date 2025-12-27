@@ -24,6 +24,10 @@ I’m currently working on:<br><br>EyeOnDriver (ADAR) – An AI & IoT-based driv
 ---
 [![](https://visitcount.itsvg.in/api?id=adityaraj0607&icon=0&color=0)](https://visitcount.itsvg.in)
 
+<!-- end list-->
+<div align="center">
+  <img src="https://github.com/adityaraj0607/adityaraj0607/raw/output/github-contribution-grid-snake-dark.svg" />
+</div>
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
