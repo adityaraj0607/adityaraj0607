@@ -18,7 +18,10 @@ I’m currently working on:<br><br>EyeOnDriver (ADAR) – An AI & IoT-based driv
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-### 🔝 Top Contributed Repo
+
+### 🔝 Top <div align="center">
+  <img src="https://github.com/adityaraj0607/adityaraj0607/raw/output/github-contribution-grid-snake-dark.svg" />
+</div>Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=adityaraj0607&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
